@@ -1,0 +1,21 @@
+{
+  "num": 19,
+  "title": "Vehicle Density Analyzer",
+  "concept": "Traffic AI basics",
+  "summary": "Estimate traffic density low/medium/high from blob counts.",
+  "kind": "vision_class",
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "demo_map": {
+    "low": "LOW traffic - short green",
+    "medium": "MEDIUM traffic",
+    "high": "HIGH traffic - longer green"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
